@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudySpace | Smart Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <h2 class="logo">✦ StudySpace</h2>
+
+        <p class="menu-title">MENU</p>
+
+        <nav>
+            <a href="#dashboard" class="active">⌂ Dashboard</a>
+            <a href="#tasks">✓ My Tasks</a>
+            <a href="#schedule">▦ Study Schedule</a>
+            <a href="#progress">◉ Progress</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <span>✧</span>
+            <p>Stay focused<br>Dream big!</p>
+        </div>
+    </aside>
+
+    <main class="main-content" id="dashboard">
+
+        <header class="topbar">
+            <div>
+                <h1>Good Morning! ☀️</h1>
+                <p>Ready to achieve your goals today?</p>
+            </div>
+
+            <div class="profile">
+                <div class="avatar">Y</div>
+                <span>Student</span>
+            </div>
+        </header>
+
+        <section class="welcome-card">
+            <div>
+                <span class="welcome-tag">YOUR DAILY SPACE ✨</span>
+                <h2>Make today count!</h2>
+                <p>Small steps every day lead to big achievements.</p>
+                <a href="#tasks" class="welcome-btn">View My Tasks →</a>
+            </div>
+            <div class="welcome-icon">📚</div>
+        </section>
+
+        <section class="stats" id="progress">
+
+            <div class="stat-card">
+                <div class="stat-icon purple">📝</div>
+                <p>Total Tasks</p>
+                <h2 id="totalTasks">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon pink">✓</div>
+                <p>Completed Tasks</p>
+                <h2 id="completedTasks">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon blue">📈</div>
+                <p>Progress</p>
+                <h2 id="progressValue">0%</h2>
+            </div>
+
+        </section>
+
+        <section class="tasks-section" id="tasks">
+
+            <div class="section-heading">
+                <div>
+                    <h2>My Tasks 📝</h2>
+                    <p>Manage your daily study activities.</p>
+                </div>
+                <span class="task-label">MY TO-DO LIST</span>
+            </div>
+
+            <div class="task-input">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What do you need to study today?"
+                >
+                <button id="addTaskBtn">+ Add Task</button>
+            </div>
+
+            <div id="taskList" class="task-list"></div>
+
+            <div class="empty-message" id="emptyMessage">
+                ✨ No tasks yet. Add your first task!
+            </div>
+
+        </section>
+
+        <section class="focus-section" id="schedule">
+            <div>
+                <span>YOUR REMINDER 💜</span>
+                <h2>Believe in yourself!</h2>
+                <p>Every little effort brings you closer to your dreams.</p>
+            </div>
+            <div class="focus-icon">🌷</div>
+        </section>
+
+        <footer>
+            Made with 💜 | StudySpace © 2026
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
